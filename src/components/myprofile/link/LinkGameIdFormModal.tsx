@@ -13,7 +13,7 @@ import {
 import { Controller, useForm } from "react-hook-form";
 import AuthErrorMsg from "@/components/auth/AuthErrorMsg";
 import { useRouter } from "next/navigation";
-import { GameAccount } from "@/types/game-account";
+import { GameAccount } from "@/shared/lib/types/game-account";
 import { useEffect } from "react";
 import { gameAccountRefreshAll } from "@/services/game-account/data.client";
 import { useMutation } from "@tanstack/react-query";

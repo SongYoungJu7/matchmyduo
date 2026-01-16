@@ -13,7 +13,7 @@ import ChatBubble, {
 } from "@/components/common/chat/ChatBubble";
 import ChatInput from "@/components/common/chat/ChatInput";
 
-import type { PostStatus } from "@/types/post";
+import type { PostStatus } from "@/shared/lib/types/post";
 
 // '오늘' 같은 날짜 구분 뱃지
 function DateDivider({ label }: { label: string }) {

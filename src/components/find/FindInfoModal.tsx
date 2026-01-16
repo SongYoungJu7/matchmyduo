@@ -1,6 +1,6 @@
 "use client";
 
-import { PostStatus } from "@/types/post";
+import { PostStatus } from "@/shared/lib/types/post";
 import FindCardContainer from "../common/container/FindCardContainer";
 import StateBadge from "../common/StateBadge";
 import { BoxButton } from "../common/button/BoxButton";
@@ -15,8 +15,8 @@ import LoadingBouncy from "../common/loading/LoadingBouncy";
 import FindMemberCard from "./main-card/FindMemberCard";
 import { useMyParties } from "@/hooks/useMyParties";
 import { Unlink } from "lucide-react";
-import { QUEUE_TYPES_LABEL } from "@/types/party";
-import { MyProfile } from "@/types/profile";
+import { QUEUE_TYPES_LABEL } from "@/shared/lib/types/party";
+import { MyProfile } from "@/shared/lib/types/profile";
 
 export default function FindInfoModal({
   currentUserData,

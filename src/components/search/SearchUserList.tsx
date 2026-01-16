@@ -1,6 +1,6 @@
 "use client";
 
-import { UserList } from "@/types/userList";
+import { UserList } from "@/shared/lib/types/userList";
 import SearchUserCard from "./SearchUserCard";
 import { useParams, usePathname, useSearchParams } from "next/navigation";
 

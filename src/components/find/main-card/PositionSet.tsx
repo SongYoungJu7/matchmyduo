@@ -1,4 +1,8 @@
-import { activePositionIcons, Position, positionIcons } from "@/types/position";
+import {
+  activePositionIcons,
+  Position,
+  positionIcons,
+} from "@/shared/lib/types/position";
 import { Asterisk } from "lucide-react";
 import Image from "next/image";
 import { twMerge } from "tailwind-merge";

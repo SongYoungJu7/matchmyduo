@@ -1,4 +1,4 @@
-import { PostStatus } from "@/types/post";
+import { PostStatus } from "@/shared/lib/types/post";
 import { cva, VariantProps } from "class-variance-authority";
 import { twMerge } from "tailwind-merge";
 

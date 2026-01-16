@@ -1,7 +1,7 @@
-import { MyProfile, UserProfile } from "@/types/profile";
+import { MyProfile, UserProfile } from "@/shared/lib/types/profile";
 import { ServerApi } from "../lib/serverApi";
-import { GameAccount } from "@/types/game-account";
-import { UserList } from "@/types/userList";
+import { GameAccount } from "@/shared/lib/types/game-account";
+import { UserList } from "@/shared/lib/types/userList";
 
 export async function getMyProfile() {
   const res = await ServerApi("/api/v1/users/me");

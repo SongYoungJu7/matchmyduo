@@ -4,7 +4,10 @@ import { useEffect, useState } from "react";
 import MyReviewFilterToggle, {
   MessageDirection,
 } from "@/components/review/myprofile/MyReviewFilterToggle";
-import { useMenuStore, useMyProfileMenuStore } from "@/stores/menuStore";
+import {
+  useMenuStore,
+  useMyProfileMenuStore,
+} from "@/shared/lib/stores/menuStore";
 import { useGetUserReviewList } from "@/hooks/reviews/useGetUserReviewList";
 import LoadingBouncy from "@/components/common/loading/LoadingBouncy";
 import useGetReviewDistribution from "@/hooks/reviews/useGetReviewDistribution";

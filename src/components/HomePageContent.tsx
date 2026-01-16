@@ -11,7 +11,7 @@ import overwatchBg from "@/assets/images/games/overwatch/overwatch-bg.jpg";
 import valorantLogo from "@/assets/images/games/valorant/valorant-logo.png";
 import valorantBg from "@/assets/images/games/valorant/valorant-bg.jpg";
 import { BoxButton } from "@/components/common/button/BoxButton";
-import { useMenuStore } from "@/stores/menuStore";
+import { useMenuStore } from "@/shared/lib/stores/menuStore";
 import { useRouter } from "next/navigation";
 import { twMerge } from "tailwind-merge";
 

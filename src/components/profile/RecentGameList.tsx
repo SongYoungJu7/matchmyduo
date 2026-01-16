@@ -1,7 +1,7 @@
 "use client";
 
 import { useGetRecentMatch } from "@/hooks/useGetRecentMatch";
-import { QUEUE_NAME, queueId } from "@/types/party";
+import { QUEUE_NAME, queueId } from "@/shared/lib/types/party";
 import Image from "next/image";
 import { twMerge } from "tailwind-merge";
 import Avatar from "../common/Avatar";

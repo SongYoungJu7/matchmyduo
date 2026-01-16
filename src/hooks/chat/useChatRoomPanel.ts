@@ -1,12 +1,12 @@
 "use client";
 
 import * as React from "react";
-import type { PostStatus } from "@/types/post";
+import type { PostStatus } from "@/shared/lib/types/post";
 import type {
   ChatHeaderUser,
   ChatMessage,
 } from "@/components/common/chat/ChatFrame";
-import { QUEUE_TYPES_LABEL, type QueueType } from "@/types/party";
+import { QUEUE_TYPES_LABEL, type QueueType } from "@/shared/lib/types/party";
 import {
   getChatMessages,
   getChatRoomDetail,

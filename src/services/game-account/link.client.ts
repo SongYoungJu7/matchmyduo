@@ -1,6 +1,6 @@
 import ClientApi from "@/lib/clientApi";
 import { showToast } from "@/lib/toast";
-import { GameAccount } from "@/types/game-account";
+import { GameAccount } from "@/shared/lib/types/game-account";
 
 type gameAccountRequestType = {
   gameType: string;

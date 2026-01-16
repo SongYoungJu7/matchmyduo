@@ -1,5 +1,5 @@
 import { getFavoriteChampions } from "@/services/game-account/data.client";
-import { Champion } from "@/types/game-account";
+import { Champion } from "@/shared/lib/types/game-account";
 import { useQuery } from "@tanstack/react-query";
 
 export function useGetFavoriteChampions(gameAccountId: number) {

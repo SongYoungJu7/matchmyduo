@@ -1,5 +1,5 @@
 import { getRecentMatches } from "@/services/game-account/data.client";
-import { Match } from "@/types/game-account";
+import { Match } from "@/shared/lib/types/game-account";
 import { useQuery } from "@tanstack/react-query";
 
 export function useGetRecentMatch({

@@ -5,7 +5,7 @@ import {
   Position,
   POSITION,
   positionIcons,
-} from "@/types/position";
+} from "@/shared/lib/types/position";
 import { Asterisk } from "lucide-react";
 import Image from "next/image";
 import { useState } from "react";

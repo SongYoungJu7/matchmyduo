@@ -2,7 +2,7 @@ import Avatar from "@/components/common/Avatar";
 import CircleBtn from "@/components/common/button/CircleBtn";
 import { API_BASE } from "@/lib/clientApi";
 import { showToast } from "@/lib/toast";
-import { MyProfile } from "@/types/profile";
+import { MyProfile } from "@/shared/lib/types/profile";
 import {
   QueryObserverResult,
   RefetchOptions,

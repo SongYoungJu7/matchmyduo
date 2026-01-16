@@ -1,9 +1,9 @@
 import ClientApi from "@/lib/clientApi";
 import { showToast } from "@/lib/toast";
-import { QueueType } from "@/types/party";
-import { Position } from "@/types/position";
-import { PostListResponse, PostStatus } from "@/types/post";
-import { Tier } from "@/types/tier";
+import { QueueType } from "@/shared/lib/types/party";
+import { Position } from "@/shared/lib/types/position";
+import { PostListResponse, PostStatus } from "@/shared/lib/types/post";
+import { Tier } from "@/shared/lib/types/tier";
 
 export async function deletePost(postId: number) {
   const res = await ClientApi(`/api/v1/posts/${postId}`, {

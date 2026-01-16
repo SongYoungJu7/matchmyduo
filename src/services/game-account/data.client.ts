@@ -5,7 +5,7 @@ import {
   Match,
   MatchDataResponse,
   Ranks,
-} from "@/types/game-account";
+} from "@/shared/lib/types/game-account";
 
 /* riot api로부터 데이터 불러와 db에 저장 */
 export async function gameAccountRefreshAll({

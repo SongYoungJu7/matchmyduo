@@ -1,5 +1,5 @@
 import { getAllReviews } from "@/services/review.client";
-import { Review } from "@/types/review";
+import { Review } from "@/shared/lib/types/review";
 import { useQuery } from "@tanstack/react-query";
 
 export default function useGetAllReviews() {

@@ -4,7 +4,7 @@ import type {
   ChatRoomDetailDto,
   ChatMessagesResponseDto,
   createChatRoomResponse,
-} from "@/types/chat";
+} from "@/shared/lib/types/chat";
 
 // 내가 속한 채팅방 목록 조회 (cursor/size는 추후 확장 대비)
 export async function getChatRooms(params?: {

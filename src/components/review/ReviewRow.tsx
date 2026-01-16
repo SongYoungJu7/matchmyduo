@@ -1,8 +1,8 @@
-import { EMOJI_SRC_MAP } from "@/types/emoji";
-import { Review } from "@/types/review";
+import { EMOJI_SRC_MAP } from "@/shared/lib/types/emoji";
+import { Review } from "@/shared/lib/types/review";
 import Image from "next/image";
 import IntroduceBubble from "../profile/IntroduceBubble";
-import formatRelativeTime from "@/utils/formatRelativeTime";
+import formatRelativeTime from "@/shared/lib/utils/formatRelativeTime";
 import Avatar from "../common/Avatar";
 import { useRouter } from "next/navigation";
 

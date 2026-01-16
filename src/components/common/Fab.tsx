@@ -6,7 +6,7 @@ import "@/css/pab.css";
 import FindInfoModal from "../find/FindInfoModal";
 import CircleBtn from "./button/CircleBtn";
 import { MessageCircleMore, Plus, Users } from "lucide-react";
-import { MyProfile } from "@/types/profile";
+import { MyProfile } from "@/shared/lib/types/profile";
 
 type View = "actions" | "find" | "chat";
 

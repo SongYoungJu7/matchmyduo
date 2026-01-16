@@ -1,5 +1,5 @@
 import ClientApi from "@/lib/clientApi";
-import { BanUser } from "@/types/userList";
+import { BanUser } from "@/shared/lib/types/userList";
 
 export async function getBanUsersList() {
   const res = await ClientApi(`/api/v1/users/me/blocks`, {

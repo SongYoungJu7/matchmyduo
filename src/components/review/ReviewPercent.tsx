@@ -6,7 +6,7 @@ import normal from "@/assets/images/emoji/emoji_normal.png";
 import bad from "@/assets/images/emoji/emoji_bad.png";
 import Image from "next/image";
 import { twMerge } from "tailwind-merge";
-import { ReviewDistribution } from "@/types/review";
+import { ReviewDistribution } from "@/shared/lib/types/review";
 
 type ReviewPercentType = "default" | "mini";
 

@@ -6,10 +6,10 @@ import { BoxButton } from "../common/button/BoxButton";
 import { EmojiRadioGroup } from "../common/button/EmojiButton";
 import { FormLabelAndContent } from "../common/FormLabelAndContent";
 import { Controller, useForm } from "react-hook-form";
-import { EmojiType } from "@/types/emoji";
-import { PostPartyDetail } from "@/types/party";
+import { EmojiType } from "@/shared/lib/types/emoji";
+import { PostPartyDetail } from "@/shared/lib/types/party";
 import ClientApi from "@/lib/clientApi";
-import { useReviewStore } from "@/stores/reviewStore";
+import { useReviewStore } from "@/shared/lib/stores/reviewStore";
 import { useQueryClient } from "@tanstack/react-query";
 import { showToast } from "@/lib/toast";
 

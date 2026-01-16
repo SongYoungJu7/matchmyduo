@@ -1,6 +1,6 @@
 import { useQuery } from "@tanstack/react-query";
 import { gameAccountRefreshAll } from "@/services/game-account/data.client";
-import { MatchDataResponse } from "@/types/game-account";
+import { MatchDataResponse } from "@/shared/lib/types/game-account";
 
 export function useGameAccountRefreshAll({
   gameAccountId,

@@ -1,6 +1,9 @@
 "use client";
 
-import { useMenuStore, useMyProfileMenuStore } from "@/stores/menuStore";
+import {
+  useMenuStore,
+  useMyProfileMenuStore,
+} from "@/shared/lib/stores/menuStore";
 import { useEffect, useState } from "react";
 import NicknameSection from "./NicknameSection";
 import ProfileImageSection from "./ProfileImageSection";
@@ -26,7 +29,7 @@ export default function AccountPageContent() {
     isLoading,
     refetch,
   } = useQuery({
-    queryKey: ['user'],
+    queryKey: ["user"],
     queryFn: getMyProfile,
   });
 

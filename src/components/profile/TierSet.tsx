@@ -1,7 +1,7 @@
 import Image from "next/image";
-import { Rank, Tier, tierIcons } from "@/types/tier";
+import { Rank, Tier, tierIcons } from "@/shared/lib/types/tier";
 import { twMerge } from "tailwind-merge";
-import { romanToNumber } from "@/utils/romanToNumber";
+import { romanToNumber } from "@/shared/lib/utils/romanToNumber";
 
 type TierSetType = "default" | "mini";
 interface TierSetProps {

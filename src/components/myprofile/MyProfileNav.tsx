@@ -1,6 +1,9 @@
 "use client";
 
-import { useMenuStore, useMyProfileMenuStore } from "@/stores/menuStore";
+import {
+  useMenuStore,
+  useMyProfileMenuStore,
+} from "@/shared/lib/stores/menuStore";
 import MyProfileMenuTab from "./MyProfileMenuTab";
 import { usePathname } from "next/navigation";
 import { useEffect } from "react";

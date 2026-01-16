@@ -1,5 +1,5 @@
 import { getRanks } from "@/services/game-account/data.client";
-import { Ranks } from "@/types/game-account";
+import { Ranks } from "@/shared/lib/types/game-account";
 import { useQuery } from "@tanstack/react-query";
 
 export function useGetRanks(gameAccountId: number) {

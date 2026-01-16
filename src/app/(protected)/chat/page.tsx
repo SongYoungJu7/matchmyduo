@@ -7,7 +7,7 @@ import { MessageCircle } from "lucide-react";
 import ChatCard from "@/components/common/chat/ChatCard";
 import ChatFrame from "@/components/common/chat/ChatFrame";
 
-import { useMenuStore } from "@/stores/menuStore";
+import { useMenuStore } from "@/shared/lib/stores/menuStore";
 
 import { useChatRooms } from "@/hooks/chat/useChatRooms";
 import { useChatRoomPanel } from "@/hooks/chat/useChatRoomPanel";

@@ -5,7 +5,7 @@ import {
   PartyCandidatesResponse,
   PartyMembersResponse,
   PostPartyDetail,
-} from "@/types/party";
+} from "@/shared/lib/types/party";
 
 export async function getMyParties() {
   const res = await ClientApi(`/api/v1/users/me/parties`, {

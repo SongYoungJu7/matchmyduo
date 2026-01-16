@@ -3,9 +3,12 @@
 import { BoxButton } from "@/components/common/button/BoxButton";
 import LinkedGameIdCard from "./LinkedGameIdCard";
 import LinkGameIdBox from "./LinkGameIdBox";
-import { useMenuStore, useMyProfileMenuStore } from "@/stores/menuStore";
+import {
+  useMenuStore,
+  useMyProfileMenuStore,
+} from "@/shared/lib/stores/menuStore";
 import { useEffect, useState } from "react";
-import { GameAccount } from "@/types/game-account";
+import { GameAccount } from "@/shared/lib/types/game-account";
 import LinkGameIdFormModal from "./LinkGameIdFormModal";
 
 export default function LinkedGameIdContainer({

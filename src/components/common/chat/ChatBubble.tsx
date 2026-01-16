@@ -3,7 +3,7 @@
 import Avatar from "@/components/common/Avatar";
 import * as Tooltip from "@radix-ui/react-tooltip";
 import * as ContextMenu from "@radix-ui/react-context-menu";
-import formatChatTime from "@/utils/formatChatTime";
+import formatChatTime from "@/shared/lib/utils/formatChatTime";
 
 export type ChatBubbleSide = "me" | "other";
 

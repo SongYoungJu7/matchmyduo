@@ -2,7 +2,10 @@ import Image from "next/image";
 import { cva, VariantProps } from "class-variance-authority";
 import { ButtonHTMLAttributes } from "react";
 import { twMerge } from "tailwind-merge";
-import { EMOJI_SRC_MAP, EmojiType as Expression } from "@/types/emoji";
+import {
+  EMOJI_SRC_MAP,
+  EmojiType as Expression,
+} from "@/shared/lib/types/emoji";
 
 interface EmojiRadioButtonProps
   extends

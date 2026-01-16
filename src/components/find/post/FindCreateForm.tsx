@@ -18,17 +18,17 @@ import {
   QUEUE_TYPES_LABEL,
   QueueType,
   RECRUIT_COUNT_OPTIONS,
-} from "@/types/party";
+} from "@/shared/lib/types/party";
 import Image from "next/image";
 import { Controller, useForm } from "react-hook-form";
-import { Position } from "@/types/position";
+import { Position } from "@/shared/lib/types/position";
 import { useEffect } from "react";
 import AuthErrorMsg from "../../auth/AuthErrorMsg";
 import { useRouter } from "next/navigation";
 import ClientApi from "@/lib/clientApi";
-import { useMenuStore } from "@/stores/menuStore";
-import { Post } from "@/types/post";
-import { GameAccount } from "@/types/game-account";
+import { useMenuStore } from "@/shared/lib/stores/menuStore";
+import { Post } from "@/shared/lib/types/post";
+import { GameAccount } from "@/shared/lib/types/game-account";
 import { showToast } from "@/lib/toast";
 
 type PostCreateForm = {

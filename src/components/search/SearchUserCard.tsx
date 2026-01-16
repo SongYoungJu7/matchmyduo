@@ -1,6 +1,6 @@
 "use client";
 
-import { SearchUser } from "@/types/userList";
+import { SearchUser } from "@/shared/lib/types/userList";
 import { ChevronRight, LinkIcon } from "lucide-react";
 import Link from "next/link";
 import IntroduceBubble from "../profile/IntroduceBubble";

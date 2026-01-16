@@ -4,7 +4,7 @@ import {
   RequestReviewsResponse,
   Review,
   ReviewDistribution,
-} from "@/types/review";
+} from "@/shared/lib/types/review";
 
 export async function getUserReviewList(userId: number) {
   const res = await ClientApi(`/api/v1/reviews/users/${userId}`, {

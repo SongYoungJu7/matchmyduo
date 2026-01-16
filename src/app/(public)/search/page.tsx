@@ -5,10 +5,10 @@ import { Link, UserRoundSearch } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
 import SearchUserList from "@/components/search/SearchUserList";
 import { useQuery } from "@tanstack/react-query";
-import { UserList } from "@/types/userList";
+import { UserList } from "@/shared/lib/types/userList";
 import { useRouter, useSearchParams } from "next/navigation";
 import LoadingBouncy from "@/components/common/loading/LoadingBouncy";
-import { useMenuStore } from "@/stores/menuStore";
+import { useMenuStore } from "@/shared/lib/stores/menuStore";
 
 export default function SearchPage() {
   const { setMenu } = useMenuStore();

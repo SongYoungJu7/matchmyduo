@@ -1,7 +1,7 @@
 "use client";
 
 import * as React from "react";
-import type { PostStatus } from "@/types/post";
+import type { PostStatus } from "@/shared/lib/types/post";
 import { getChatRooms } from "@/services/chats.client";
 import type { ChatMessage } from "@/components/common/chat/ChatFrame";
 import { useMemo } from "react";

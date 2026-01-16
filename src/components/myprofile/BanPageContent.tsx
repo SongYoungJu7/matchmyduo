@@ -3,8 +3,11 @@
 import Avatar from "@/components/common/Avatar";
 import { BoxButton } from "@/components/common/button/BoxButton";
 import ClientApi from "@/lib/clientApi";
-import { useMenuStore, useMyProfileMenuStore } from "@/stores/menuStore";
-import { formatDateToDash } from "@/utils/formatDateToDot";
+import {
+  useMenuStore,
+  useMyProfileMenuStore,
+} from "@/shared/lib/stores/menuStore";
+import { formatDateToDash } from "@/shared/lib/utils/formatDateToDot";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { startTransition, useEffect, useOptimistic } from "react";
 import LoadingBouncy from "../common/loading/LoadingBouncy";

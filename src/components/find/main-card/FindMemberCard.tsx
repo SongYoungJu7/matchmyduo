@@ -4,13 +4,13 @@ import { Crown, Minus, Plus } from "lucide-react";
 import Avatar from "../../common/Avatar";
 import CircleBtn from "../../common/button/CircleBtn";
 import InviteMemberModal from "../InviteMemberModal";
-import { useInviteStore } from "@/stores/inviteStore";
-import { PostPartyMemberDetail } from "@/types/party";
+import { useInviteStore } from "@/shared/lib/stores/inviteStore";
+import { PostPartyMemberDetail } from "@/shared/lib/types/party";
 import { kickOutMember } from "@/services/party.client";
 import { useRouter } from "next/navigation";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { getBanUsersList } from "@/services/ban.client";
-import { BanUser } from "@/types/userList";
+import { BanUser } from "@/shared/lib/types/userList";
 
 type FindMemberCardType = "default" | "modal";
 interface FindMemberCardProps {

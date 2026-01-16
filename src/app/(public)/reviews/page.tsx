@@ -3,7 +3,7 @@
 import { BoxButton } from "@/components/common/button/BoxButton";
 import Dropdown from "@/components/common/Dropdown";
 import { useEffect, useMemo, useState } from "react";
-import { useMenuStore } from "@/stores/menuStore";
+import { useMenuStore } from "@/shared/lib/stores/menuStore";
 import useGetAllReviews from "@/hooks/reviews/useGetAllReviews";
 import LoadingBouncy from "@/components/common/loading/LoadingBouncy";
 import ReviewRow from "@/components/review/ReviewRow";

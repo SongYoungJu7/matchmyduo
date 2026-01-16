@@ -1,5 +1,5 @@
 import { getUserProfile } from "@/services/user.client";
-import { UserProfile } from "@/types/profile";
+import { UserProfile } from "@/shared/lib/types/profile";
 import { useQuery } from "@tanstack/react-query";
 
 export default function useGetUserProfile(userId: number) {

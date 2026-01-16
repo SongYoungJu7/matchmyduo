@@ -1,6 +1,6 @@
 import { useQuery, UseQueryOptions } from "@tanstack/react-query";
 import { getMyParties } from "@/services/party.client";
-import type { MyPartyListResponse } from "@/types/party";
+import type { MyPartyListResponse } from "@/shared/lib/types/party";
 
 export function useMyParties(currentUserId?: number) {
   return useQuery<MyPartyListResponse | null>({

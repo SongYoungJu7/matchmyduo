@@ -1,6 +1,6 @@
 "use client";
 
-import { useMenuStore } from "@/stores/menuStore";
+import { useMenuStore } from "@/shared/lib/stores/menuStore";
 import { useRouter } from "next/navigation";
 import { ButtonHTMLAttributes, useTransition } from "react";
 import { twMerge } from "tailwind-merge";

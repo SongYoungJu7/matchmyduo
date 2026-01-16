@@ -1,6 +1,6 @@
 import ClientApi from "@/lib/clientApi";
 import { showToast } from "@/lib/toast";
-import { MyProfile, UserProfile } from "@/types/profile";
+import { MyProfile, UserProfile } from "@/shared/lib/types/profile";
 
 export async function getUserProfile(userId: number) {
   const res = await ClientApi(`/api/v1/users/${userId}`, {

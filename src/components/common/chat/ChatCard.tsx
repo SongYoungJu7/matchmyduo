@@ -3,7 +3,7 @@
 import * as DropdownMenu from "@radix-ui/react-dropdown-menu";
 import { MoreVertical } from "lucide-react";
 
-import formatRelativeTime from "@/utils/formatRelativeTime";
+import formatRelativeTime from "@/shared/lib/utils/formatRelativeTime";
 import Avatar from "@/components/common/Avatar";
 
 export type ChatCardMenuItem = {

@@ -1,4 +1,4 @@
-import { EmojiType } from "@/types/emoji";
+import { EmojiType } from "@/shared/lib/types/emoji";
 import { create } from "zustand";
 import { devtools } from "zustand/middleware";
 import { immer } from "zustand/middleware/immer";

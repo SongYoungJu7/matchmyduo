@@ -4,7 +4,7 @@ import { BoxButton } from "../common/button/BoxButton";
 import FormModalContainer from "../common/container/FormModalContainer";
 import * as Dialog from "@radix-ui/react-dialog";
 import InviteMemberCard from "./InviteMemberCard";
-import { useInviteStore } from "@/stores/inviteStore";
+import { useInviteStore } from "@/shared/lib/stores/inviteStore";
 import { getCandidates, inviteMember } from "@/services/party.client";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { UserX } from "lucide-react";

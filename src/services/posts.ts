@@ -1,6 +1,6 @@
 import { ServerApi } from "@/lib/serverApi";
 import { showToast } from "@/lib/toast";
-import { Post, PostListResponse } from "@/types/post";
+import { Post, PostListResponse } from "@/shared/lib/types/post";
 
 export async function GetPosts() {
   const res = await ServerApi(`/api/v1/posts`, {

@@ -2,7 +2,7 @@
 
 "use client";
 
-import { PostStatus } from "@/types/post";
+import { PostStatus } from "@/shared/lib/types/post";
 import * as TogglePrimitive from "@radix-ui/react-toggle";
 import { cva, type VariantProps } from "class-variance-authority";
 import { twMerge } from "tailwind-merge";
