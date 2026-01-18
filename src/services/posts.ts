@@ -1,5 +1,5 @@
 import { ServerApi } from "@/lib/serverApi";
-import { showToast } from "@/lib/toast";
+import { showToast } from "@/shared/lib/toast";
 import { Post, PostListResponse } from "@/shared/lib/types/post";
 
 export async function GetPosts() {

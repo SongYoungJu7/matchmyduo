@@ -1,15 +1,14 @@
 "use client";
 
-import { BoxButton } from "../common/button/BoxButton";
-import FormModalContainer from "../common/container/FormModalContainer";
 import * as Dialog from "@radix-ui/react-dialog";
-import InviteMemberCard from "./InviteMemberCard";
 import { useInviteStore } from "@/shared/lib/stores/inviteStore";
 import { getCandidates, inviteMember } from "@/services/party.client";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { UserX } from "lucide-react";
 import { useRouter } from "next/navigation";
-import { showToast } from "@/lib/toast";
+import { showToast } from "@/shared/lib/toast";
+import { BoxButton, FormModalContainer } from "@/shared/ui";
+import InviteMemberCard from "./InviteMemberCard";
 
 export default function InviteMemberModal({
   postId,

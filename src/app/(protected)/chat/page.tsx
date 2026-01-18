@@ -3,17 +3,13 @@
 import * as React from "react";
 import * as Tabs from "@radix-ui/react-tabs";
 import { MessageCircle } from "lucide-react";
-
-import ChatCard from "@/components/common/chat/ChatCard";
-import ChatFrame from "@/components/common/chat/ChatFrame";
-
 import { useMenuStore } from "@/shared/lib/stores/menuStore";
-
 import { useChatRooms } from "@/hooks/chat/useChatRooms";
 import { useChatRoomPanel } from "@/hooks/chat/useChatRoomPanel";
-
 import { leaveChatRoom } from "@/services/chats.client";
 import { wsService } from "@/services/websocket";
+import ChatCard from "@/features/chat/ui/ChatCard";
+import ChatFrame from "@/features/chat/ui/ChatFrame";
 
 function SegmentedTabs() {
   return (

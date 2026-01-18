@@ -1,4 +1,4 @@
-import ClientApi from "@/lib/clientApi";
+import ClientApi from "@/shared/api/clientApi";
 import { BanUser } from "@/shared/lib/types/userList";
 
 export async function getBanUsersList() {

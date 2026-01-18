@@ -1,21 +1,20 @@
 "use client";
 
-import { BoxButton } from "@/components/common/button/BoxButton";
-import TextInput from "@/components/common/TextInput";
 import { useState } from "react";
-import AuthErrorMsg from "../AuthErrorMsg";
 import { twMerge } from "tailwind-merge";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
-import {
-  sendCodeSchema,
-  verifyCodeSchema,
-  signUpSchema,
-  type SignUpForm,
-} from "@/lib/validation/signupSchema";
 import { useRouter } from "next/navigation";
 import { sendEmailCode, signUp, verifyEmailCode } from "@/app/api/auth/signUp";
-import { showToast } from "@/lib/toast";
+import { showToast } from "@/shared/lib/toast";
+import {
+  sendCodeSchema,
+  signUpSchema,
+  verifyCodeSchema,
+} from "@/features/auth/model/schema";
+import type { SignUpForm } from "@/features/auth/model/schema";
+import { BoxButton, TextInput } from "@/shared/ui";
+import AuthErrorMsg from "../AuthErrorMsg";
 
 export default function SignUpForm() {
   const [isCodeSent, setIsCodeSent] = useState(false);

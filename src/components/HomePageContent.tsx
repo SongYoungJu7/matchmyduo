@@ -10,10 +10,10 @@ import overwatchLogo from "@/assets/images/games/overwatch/overwatch-logo.png";
 import overwatchBg from "@/assets/images/games/overwatch/overwatch-bg.jpg";
 import valorantLogo from "@/assets/images/games/valorant/valorant-logo.png";
 import valorantBg from "@/assets/images/games/valorant/valorant-bg.jpg";
-import { BoxButton } from "@/components/common/button/BoxButton";
 import { useMenuStore } from "@/shared/lib/stores/menuStore";
 import { useRouter } from "next/navigation";
 import { twMerge } from "tailwind-merge";
+import { BoxButton } from "@/shared/ui";
 
 const games = [
   {

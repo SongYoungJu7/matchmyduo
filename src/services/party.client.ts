@@ -1,11 +1,11 @@
-import ClientApi from "@/lib/clientApi";
-import { showToast } from "@/lib/toast";
+import ClientApi from "@/shared/api/clientApi";
+import { showToast } from "@/shared/lib/toast";
 import {
   MyPartyListResponse,
   PartyCandidatesResponse,
   PartyMembersResponse,
   PostPartyDetail,
-} from "@/shared/lib/types/party";
+} from "@/features/find/model/party";
 
 export async function getMyParties() {
   const res = await ClientApi(`/api/v1/users/me/parties`, {

@@ -1,4 +1,4 @@
-import { Review, ReviewDistribution } from "@/shared/lib/types/review";
+import { Review, ReviewDistribution } from "@/features/review/model/review";
 import ReviewCard from "./ReviewCard";
 import ReviewPercent from "../ReviewPercent";
 import { MessageDirection } from "./MyReviewFilterToggle";

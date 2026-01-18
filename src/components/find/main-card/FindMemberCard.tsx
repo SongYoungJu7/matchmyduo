@@ -1,16 +1,15 @@
 "use client";
 
 import { Crown, Minus, Plus } from "lucide-react";
-import Avatar from "../../common/Avatar";
-import CircleBtn from "../../common/button/CircleBtn";
-import InviteMemberModal from "../InviteMemberModal";
 import { useInviteStore } from "@/shared/lib/stores/inviteStore";
-import { PostPartyMemberDetail } from "@/shared/lib/types/party";
+import { PostPartyMemberDetail } from "@/features/find/model/party";
 import { kickOutMember } from "@/services/party.client";
 import { useRouter } from "next/navigation";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { getBanUsersList } from "@/services/ban.client";
 import { BanUser } from "@/shared/lib/types/userList";
+import { Avatar, CircleBtn } from "@/shared/ui";
+import InviteMemberModal from "../InviteMemberModal";
 
 type FindMemberCardType = "default" | "modal";
 interface FindMemberCardProps {

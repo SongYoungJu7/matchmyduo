@@ -1,9 +1,9 @@
 "use client";
 
-import { BoxButton } from "@/components/common/button/BoxButton";
 import { Link2Off } from "lucide-react";
 import { useState } from "react";
 import LinkGameIdFormModal from "./LinkGameIdFormModal";
+import { BoxButton } from "@/shared/ui";
 
 export default function LinkGameIdBox() {
   const [isOpen, setIsOpen] = useState(false);

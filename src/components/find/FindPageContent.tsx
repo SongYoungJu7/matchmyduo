@@ -1,31 +1,32 @@
 "use client";
 
-import { BoxButton } from "@/components/common/button/BoxButton";
-import ToggleBtn from "@/components/common/button/ToggleBtn";
-import Dropdown from "@/components/common/Dropdown";
 import FindCard from "@/components/find/main-card/FindCard";
 import PositionFilterBtns from "@/components/find/PositionFilterBtns";
 import { useEffect, useMemo, useState } from "react";
 import { useMenuStore } from "@/shared/lib/stores/menuStore";
-import { Post, PostListResponse, PostStatus } from "@/shared/lib/types/post";
+
 import { Unlink } from "lucide-react";
 import gameIconLol from "@/assets/images/game-icon-lol.png";
 import Image from "next/image";
 import { useRouter } from "next/navigation";
+
+import { MyProfile } from "@/shared/lib/types/profile";
+import { GameAccount } from "@/shared/lib/types/game-account";
+import { useMyParties } from "@/hooks/useMyParties";
+import { useQuery } from "@tanstack/react-query";
+import { GetPosts } from "@/services/posts.client";
+import { Position } from "@/shared/lib/types/position";
+import { Post, PostListResponse } from "@/features/find/model/posts";
+import { PostStatus } from "@/shared/lib/types/post";
 import {
   QUEUE_TYPES,
   QUEUE_TYPES_LABEL,
   QueueType,
-} from "@/shared/lib/types/party";
-import { Tier, TIERS, TIERS_LABEL } from "@/shared/lib/types/tier";
-import { MyProfile } from "@/shared/lib/types/profile";
-import { GameAccount } from "@/shared/lib/types/game-account";
-import { useMyParties } from "@/hooks/useMyParties";
-import LoadingBouncy from "../common/loading/LoadingBouncy";
-import { useQuery } from "@tanstack/react-query";
-import { GetPosts } from "@/services/posts.client";
-import { Position } from "@/shared/lib/types/position";
-import { showToast } from "@/lib/toast";
+} from "@/features/find/model/party";
+import { Tier } from "@/shared/lib/types/tier";
+import { BoxButton, Dropdown, LoadingBouncy, ToggleBtn } from "@/shared/ui";
+import { showToast } from "@/shared/lib/toast";
+import { TIERS, TIERS_LABEL } from "@/shared/lib/constants/tier";
 
 export default function FindPageContent({
   postData,

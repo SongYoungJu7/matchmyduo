@@ -1,6 +1,4 @@
-import TextInput from "@/components/common/TextInput";
-import ClientApi from "@/lib/clientApi";
-import { nicknameSchema } from "@/lib/validation/nicknameSchema";
+import ClientApi from "@/shared/api/clientApi";
 import { CircleAlert } from "lucide-react";
 import {
   useEffect,
@@ -10,8 +8,10 @@ import {
   useTransition,
 } from "react";
 import dayjs from "dayjs";
-import { showToast } from "@/lib/toast";
+import { showToast } from "@/shared/lib/toast";
 import { useQueryClient } from "@tanstack/react-query";
+import { nicknameSchema } from "@/features/auth/model/schema";
+import { TextInput } from "@/shared/ui";
 
 interface NicknameProps {
   initialNickname: string;

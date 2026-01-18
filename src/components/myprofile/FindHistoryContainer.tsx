@@ -1,18 +1,16 @@
 "use client";
 
 import { Crown } from "lucide-react";
-import CircleBtn from "../common/button/CircleBtn";
-import Dropdown from "../common/Dropdown";
-import FindHistoryCard from "./FindHistoryCard";
 import { useEffect, useMemo, useState } from "react";
 import {
   useMenuStore,
   useMyProfileMenuStore,
 } from "@/shared/lib/stores/menuStore";
 import { useMyParties } from "@/hooks/useMyParties";
-import LoadingBouncy from "../common/loading/LoadingBouncy";
-import { MyProfile } from "@/shared/lib/types/profile";
 import { PostStatus } from "@/shared/lib/types/post";
+import { MyProfile } from "@/shared/lib/types/profile";
+import { CircleBtn, Dropdown, LoadingBouncy } from "@/shared/ui";
+import FindHistoryCard from "./FindHistoryCard";
 
 type StatusFilter = "ALL" | PostStatus;
 

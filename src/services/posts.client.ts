@@ -1,6 +1,6 @@
-import ClientApi from "@/lib/clientApi";
-import { showToast } from "@/lib/toast";
-import { QueueType } from "@/shared/lib/types/party";
+import ClientApi from "@/shared/api/clientApi";
+import { showToast } from "@/shared/lib/toast";
+import { QueueType } from "@/features/find/model/party";
 import { Position } from "@/shared/lib/types/position";
 import { PostListResponse, PostStatus } from "@/shared/lib/types/post";
 import { Tier } from "@/shared/lib/types/tier";

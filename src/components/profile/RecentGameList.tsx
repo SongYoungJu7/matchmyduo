@@ -1,12 +1,11 @@
 "use client";
 
 import { useGetRecentMatch } from "@/hooks/useGetRecentMatch";
-import { QUEUE_NAME, queueId } from "@/shared/lib/types/party";
+import { QUEUE_NAME, queueId } from "@/features/find/model/party";
 import Image from "next/image";
 import { twMerge } from "tailwind-merge";
-import Avatar from "../common/Avatar";
 import { useEffect, useState } from "react";
-import { BoxButton } from "../common/button/BoxButton";
+import { Avatar, BoxButton } from "@/shared/ui";
 
 const VIEW_STEP = 5;
 

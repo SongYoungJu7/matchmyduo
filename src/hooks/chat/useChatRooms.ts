@@ -3,7 +3,7 @@
 import * as React from "react";
 import type { PostStatus } from "@/shared/lib/types/post";
 import { getChatRooms } from "@/services/chats.client";
-import type { ChatMessage } from "@/components/common/chat/ChatFrame";
+import type { ChatMessage } from "@/shared/ui/chat/ChatFrame";
 import { useMemo } from "react";
 import { wsService, type ChatWebSocketMessage } from "@/services/websocket";
 import { useSearchParams } from "next/navigation";

@@ -1,5 +1,5 @@
 import { getReviewDistribution } from "@/services/review.client";
-import { ReviewDistribution } from "@/shared/lib/types/review";
+import { ReviewDistribution } from "@/features/review/model/review";
 import { useQuery } from "@tanstack/react-query";
 
 export default function useGetReviewDistribution(userId: number) {

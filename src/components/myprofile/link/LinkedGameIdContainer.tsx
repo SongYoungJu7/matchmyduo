@@ -1,15 +1,15 @@
 "use client";
 
-import { BoxButton } from "@/components/common/button/BoxButton";
-import LinkedGameIdCard from "./LinkedGameIdCard";
-import LinkGameIdBox from "./LinkGameIdBox";
 import {
   useMenuStore,
   useMyProfileMenuStore,
 } from "@/shared/lib/stores/menuStore";
 import { useEffect, useState } from "react";
 import { GameAccount } from "@/shared/lib/types/game-account";
+import LinkedGameIdCard from "./LinkedGameIdCard";
+import { BoxButton } from "@/shared/ui";
 import LinkGameIdFormModal from "./LinkGameIdFormModal";
+import LinkGameIdBox from "./LinkGameIdBox";
 
 export default function LinkedGameIdContainer({
   gameAccountData,

@@ -1,8 +1,7 @@
-import { BoxButton } from "@/components/common/button/BoxButton";
-import TextInput from "@/components/common/TextInput";
 import IntroduceBubble from "@/components/profile/IntroduceBubble";
-import ClientApi from "@/lib/clientApi";
-import { showToast } from "@/lib/toast";
+import ClientApi from "@/shared/api/clientApi";
+import { showToast } from "@/shared/lib/toast";
+import { BoxButton, TextInput } from "@/shared/ui";
 import { useEffect, useRef, useState } from "react";
 
 interface CommentProps {
@@ -60,7 +59,9 @@ export default function CommentSection({ initialComment }: CommentProps) {
             placeholder={comment}
             className="h-12 py-4 text-base"
           />
-          {commentError && <p className="ml-2 text-sm text-negative">{commentError}</p>}
+          {commentError && (
+            <p className="text-negative ml-2 text-sm">{commentError}</p>
+          )}
           <div className="mt-[11px] mr-2 flex gap-4 self-end">
             <button
               type="submit"
@@ -74,9 +75,7 @@ export default function CommentSection({ initialComment }: CommentProps) {
                   return;
                 }
                 if (tempComment.length > 40) {
-                  setCommentError(
-                    "소개글은 40자 이하여야 합니다.",
-                  );
+                  setCommentError("소개글은 40자 이하여야 합니다.");
                   return;
                 }
               }}

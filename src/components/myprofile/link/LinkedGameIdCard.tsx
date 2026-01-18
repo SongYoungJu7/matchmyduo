@@ -4,16 +4,14 @@ import Image from "next/image";
 import LolLogo from "@/assets/images/games/lol/lol-logo.png";
 import OverwatchLogo from "@/assets/images/games/overwatch/overwatch-logo.png";
 import ValorantLogo from "@/assets/images/games/valorant/valorant-logo.png";
-import { BoxButton } from "@/components/common/button/BoxButton";
 import { twMerge } from "tailwind-merge";
-import HorizontalCardContainer from "@/components/common/container/HorizontalCardContainer";
-import formatDateToDot from "@/shared/lib/utils/formatDateToDot";
 import { GameAccount } from "@/shared/lib/types/game-account";
 import { UnlinkGameAccount } from "@/services/game-account/link.client";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
+import { BoxButton, ConfirmModal, HorizontalCardContainer } from "@/shared/ui";
+import formatDateToDot from "@/shared/lib/utils/format/formatDateToDot";
 import LinkGameIdFormModal from "./LinkGameIdFormModal";
-import { ConfirmModal } from "@/components/common/ConfirmModal";
 
 interface GameIdItemProps {
   gameAccountData: GameAccount;

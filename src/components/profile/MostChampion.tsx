@@ -1,7 +1,7 @@
 import { twMerge } from "tailwind-merge";
-import Avatar from "../common/Avatar";
 import { cva, VariantProps } from "class-variance-authority";
 import { Champion } from "@/shared/lib/types/game-account";
+import { Avatar } from "@/shared/ui";
 
 const container = cva("flex flex-col", {
   variants: {

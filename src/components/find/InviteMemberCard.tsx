@@ -1,10 +1,9 @@
-import Avatar from "../common/Avatar";
-import HorizontalCardContainer from "../common/container/HorizontalCardContainer";
 import { Check } from "lucide-react";
 import { twMerge } from "tailwind-merge";
 import { useInviteStore } from "@/shared/lib/stores/inviteStore";
 import React from "react";
-import { Candidate } from "@/shared/lib/types/party";
+import { Candidate } from "@/features/find/model/party";
+import { Avatar, HorizontalCardContainer } from "@/shared/ui";
 
 function InviteMemberCard({ data }: { data: Candidate }) {
   const isChecked = useInviteStore((s) =>

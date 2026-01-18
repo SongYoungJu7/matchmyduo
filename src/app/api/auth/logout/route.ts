@@ -1,4 +1,4 @@
-import { API_BASE } from "@/lib/clientApi";
+import { API_BASE } from "@/shared/api/clientApi";
 import { NextResponse } from "next/server";
 
 export async function POST() {

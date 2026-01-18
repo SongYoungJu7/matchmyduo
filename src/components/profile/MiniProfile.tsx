@@ -1,18 +1,16 @@
 "use client";
 
-import Avatar from "../common/Avatar";
-import { BoxButton } from "../common/button/BoxButton";
-import FindCardContainer from "../common/container/FindCardContainer";
-import IntroduceBubble from "./IntroduceBubble";
-import { twMerge } from "tailwind-merge";
-import ClientApi from "@/lib/clientApi";
-import { UserProfile } from "@/shared/lib/types/profile";
-import { ReviewDistribution } from "@/shared/lib/types/review";
-import ReviewPercent from "../review/ReviewPercent";
-import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
+import { ReviewDistribution } from "@/features/review/model/review";
 import { getBanUsersList } from "@/services/ban.client";
+import ClientApi from "@/shared/api/clientApi";
+import { showToast } from "@/shared/lib/toast";
+import { UserProfile } from "@/shared/lib/types/profile";
+import { Avatar, BoxButton, FindCardContainer } from "@/shared/ui";
+import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { useRouter } from "next/navigation";
-import { showToast } from "@/lib/toast";
+import { twMerge } from "tailwind-merge";
+import IntroduceBubble from "./IntroduceBubble";
+import ReviewPercent from "../review/ReviewPercent";
 
 interface MiniProfileProps extends React.ComponentPropsWithoutRef<"div"> {
   userData: UserProfile;

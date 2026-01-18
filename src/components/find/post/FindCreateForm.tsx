@@ -1,15 +1,6 @@
 "use client";
 
 import * as Switch from "@radix-ui/react-switch";
-import Dropdown from "../../common/Dropdown";
-import HorizontalCardContainer from "../../common/container/HorizontalCardContainer";
-import Avatar from "../../common/Avatar";
-
-import { FormLabelAndContent } from "../../common/FormLabelAndContent";
-
-import TextInput from "../../common/TextInput";
-import { BoxButton } from "../../common/button/BoxButton";
-import FindPositionCheckList from "./FindPositionCheckList";
 import {
   GAME_MODE_IDS,
   GAME_MODE_META,
@@ -18,18 +9,27 @@ import {
   QUEUE_TYPES_LABEL,
   QueueType,
   RECRUIT_COUNT_OPTIONS,
-} from "@/shared/lib/types/party";
+} from "@/features/find/model/party";
 import Image from "next/image";
 import { Controller, useForm } from "react-hook-form";
 import { Position } from "@/shared/lib/types/position";
 import { useEffect } from "react";
-import AuthErrorMsg from "../../auth/AuthErrorMsg";
 import { useRouter } from "next/navigation";
-import ClientApi from "@/lib/clientApi";
+import ClientApi from "@/shared/api/clientApi";
 import { useMenuStore } from "@/shared/lib/stores/menuStore";
-import { Post } from "@/shared/lib/types/post";
 import { GameAccount } from "@/shared/lib/types/game-account";
-import { showToast } from "@/lib/toast";
+import { showToast } from "@/shared/lib/toast";
+import { Post } from "@/features/find/model/posts";
+import {
+  Avatar,
+  BoxButton,
+  Dropdown,
+  FormLabelAndContent,
+  HorizontalCardContainer,
+  TextInput,
+} from "@/shared/ui";
+import AuthErrorMsg from "@/components/auth/AuthErrorMsg";
+import FindPositionCheckList from "./FindPositionCheckList";
 
 type PostCreateForm = {
   gameMode: GameMode;

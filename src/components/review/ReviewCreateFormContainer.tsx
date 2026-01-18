@@ -1,8 +1,8 @@
 "use client";
 
+import { FormModalContainer } from "@/shared/ui";
 import * as Dialog from "@radix-ui/react-dialog";
 import { useRouter } from "next/navigation";
-import FormModalContainer from "../common/container/FormModalContainer";
 import ReviewCreateForm from "./ReviewCreateForm";
 
 export default function ReviewCreateFormContainer({

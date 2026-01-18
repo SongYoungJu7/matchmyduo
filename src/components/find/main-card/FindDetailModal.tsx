@@ -1,22 +1,24 @@
 "use client";
 
-import HorizontalCardContainer from "../../common/container/HorizontalCardContainer";
-import Avatar from "../../common/Avatar";
-import FormModalContainer from "../../common/container/FormModalContainer";
-import { FormLabelAndContent } from "../../common/FormLabelAndContent";
 import * as Dialog from "@radix-ui/react-dialog";
-import { BoxButton } from "../../common/button/BoxButton";
 import { Headset } from "lucide-react";
 import { twMerge } from "tailwind-merge";
-import PositionSet from "./PositionSet";
-import { Post } from "@/shared/lib/types/post";
-import { GAME_MODE_META, QUEUE_TYPES_LABEL } from "@/shared/lib/types/party";
+import { GAME_MODE_META, QUEUE_TYPES_LABEL } from "@/features/find/model/party";
 import { useMenuStore } from "@/shared/lib/stores/menuStore";
 import { useRouter } from "next/navigation";
 import { deletePost } from "@/services/posts.client";
 import { useState } from "react";
-import { ConfirmModal } from "@/components/common/ConfirmModal";
 import { useQueryClient } from "@tanstack/react-query";
+import { Post } from "@/features/find/model/posts";
+import {
+  Avatar,
+  BoxButton,
+  ConfirmModal,
+  FormLabelAndContent,
+  FormModalContainer,
+  HorizontalCardContainer,
+} from "@/shared/ui";
+import PositionSet from "./PositionSet";
 
 interface FindDetailModalProps {
   postData: Post;

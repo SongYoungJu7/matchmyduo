@@ -11,10 +11,8 @@ import CommentSection from "./CommentSection";
 import PasswordSection from "./PasswordSection";
 import { useQuery } from "@tanstack/react-query";
 import { getMyProfile, userResgin } from "@/services/user.client";
-import LoadingBouncy from "@/components/common/loading/LoadingBouncy";
-import { BoxButton } from "@/components/common/button/BoxButton";
-import { ConfirmModal } from "@/components/common/ConfirmModal";
 import { useRouter } from "next/navigation";
+import { BoxButton, ConfirmModal, LoadingBouncy } from "@/shared/ui";
 
 export default function AccountPageContent() {
   const router = useRouter();

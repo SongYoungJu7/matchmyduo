@@ -1,13 +1,12 @@
 "use client";
 
-import { BoxButton } from "@/components/common/button/BoxButton";
-import TextInput from "@/components/common/TextInput";
 import { useState } from "react";
-import AuthErrorMsg from "../AuthErrorMsg";
 import { useForm } from "react-hook-form";
-import { LoginFormValues, loginSchema } from "@/lib/validation/loginSchema";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { useRouter } from "next/navigation";
+import { LoginFormValues, loginSchema } from "@/features/auth/model/schema";
+import { BoxButton, TextInput } from "@/shared/ui";
+import AuthErrorMsg from "../AuthErrorMsg";
 
 export default function LoginForm() {
   const router = useRouter();

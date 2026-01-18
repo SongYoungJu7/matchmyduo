@@ -1,11 +1,10 @@
 "use client";
-
-import FormModalContainer from "../../common/container/FormModalContainer";
 import * as Dialog from "@radix-ui/react-dialog";
-import FindCreateForm from "./FindCreateForm";
 import { useRouter } from "next/navigation";
-import { Post } from "@/shared/lib/types/post";
 import { GameAccount } from "@/shared/lib/types/game-account";
+import { Post } from "@/features/find/model/posts";
+import { FormModalContainer } from "@/shared/ui";
+import FindCreateForm from "./FindCreateForm";
 
 export default function FindCreateFormContainer({
   type,

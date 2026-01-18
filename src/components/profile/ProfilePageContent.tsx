@@ -1,16 +1,11 @@
 "use client";
 
-import Avatar from "@/components/common/Avatar";
-import { BoxButton } from "@/components/common/button/BoxButton";
-import HorizontalCardContainer from "@/components/common/container/HorizontalCardContainer";
-import IntroduceBubble from "@/components/profile/IntroduceBubble";
 import TierSet from "@/components/profile/TierSet";
 import WinRate from "@/components/profile/WinRate";
 import ReviewCard from "@/components/review/myprofile/ReviewCard";
 import ReviewPercent from "@/components/review/ReviewPercent";
 import Image from "next/image";
 import LolLogo from "@/assets/images/games/lol/lol-logo.png";
-import { MyProfile, UserProfile } from "@/shared/lib/types/profile";
 import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { GameAccount } from "@/shared/lib/types/game-account";
@@ -21,14 +16,21 @@ import { useGetRanks } from "@/hooks/useGetRanks";
 import { useGetUserReviewList } from "@/hooks/reviews/useGetUserReviewList";
 import useGetReviewDistribution from "@/hooks/reviews/useGetReviewDistribution";
 import RecentGameList from "./RecentGameList";
-import ClientApi from "@/lib/clientApi";
+import ClientApi from "@/shared/api/clientApi";
 import { useMenuStore } from "@/shared/lib/stores/menuStore";
-import LoadingBouncy from "../common/loading/LoadingBouncy";
 import { gameAccountRefreshAll } from "@/services/game-account/data.client";
 import { RefreshCooldown } from "./RefreshCooldown";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { getBanUsersList } from "@/services/ban.client";
-import { showToast } from "@/lib/toast";
+import { showToast } from "@/shared/lib/toast";
+import { MyProfile, UserProfile } from "@/shared/lib/types/profile";
+import {
+  Avatar,
+  BoxButton,
+  HorizontalCardContainer,
+  LoadingBouncy,
+} from "@/shared/ui";
+import IntroduceBubble from "./IntroduceBubble";
 
 const REFRESH_COOLDOWN_MS = 2 * 60 * 1000;
 

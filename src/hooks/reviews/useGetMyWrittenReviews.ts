@@ -1,5 +1,5 @@
 import { getMyWrittenReviews } from "@/services/review.client";
-import { Review } from "@/shared/lib/types/review";
+import { Review } from "@/features/review/model/review";
 import { useQuery } from "@tanstack/react-query";
 
 export default function useGetMyWrittenReviews() {

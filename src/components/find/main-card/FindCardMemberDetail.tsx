@@ -1,6 +1,6 @@
-import FindCardContainer from "../../common/container/FindCardContainer";
 import FindMemberCard from "@/components/find/main-card/FindMemberCard";
-import { PostPartyMemberDetail } from "@/shared/lib/types/party";
+import { PostPartyMemberDetail } from "@/features/find/model/party";
+import { FindCardContainer } from "@/shared/ui";
 
 export default function FindCardMemberDetail({
   isLeader,

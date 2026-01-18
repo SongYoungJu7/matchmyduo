@@ -9,19 +9,17 @@ import emojiBad from "@/assets/images/emoji/emoji_bad.png";
 import lolLogo from "@/assets/images/games/lol/lol-logo.png";
 import overwatchLogo from "@/assets/images/games/overwatch/overwatch-logo.png";
 import valorantLogo from "@/assets/images/games/valorant/valorant-logo.png";
-import formatRelativeTime from "@/shared/lib/utils/formatRelativeTime";
+import formatRelativeTime from "@/shared/lib/utils/format/formatRelativeTime";
 import type { EmojiType as Emotion } from "@/shared/lib/types/emoji";
-import IntroduceBubble from "../../profile/IntroduceBubble";
-import HorizontalCardContainer from "../../common/container/HorizontalCardContainer";
-import Avatar from "../../common/Avatar";
 import { MessageDirection } from "./MyReviewFilterToggle";
-import ClientApi from "@/lib/clientApi";
+import ClientApi from "@/shared/api/clientApi";
 import { useRouter } from "next/navigation";
 import { useQueryClient } from "@tanstack/react-query";
 import { useReviewStore } from "@/shared/lib/stores/reviewStore";
-import { showToast } from "@/lib/toast";
+import { showToast } from "@/shared/lib/toast";
 import { twMerge } from "tailwind-merge";
-import { ConfirmModal } from "@/components/common/ConfirmModal";
+import { Avatar, ConfirmModal, HorizontalCardContainer } from "@/shared/ui";
+import IntroduceBubble from "@/components/profile/IntroduceBubble";
 
 type GameName = "lol" | "overwatch" | "valorant";
 

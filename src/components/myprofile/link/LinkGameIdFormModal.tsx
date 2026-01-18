@@ -1,10 +1,6 @@
 "use client";
 
 import { CircleAlert } from "lucide-react";
-import TextInput from "@/components/common/TextInput";
-import Dropdown from "@/components/common/Dropdown";
-import { BoxButton } from "@/components/common/button/BoxButton";
-import FormModalContainer from "../../common/container/FormModalContainer";
 import * as Dialog from "@radix-ui/react-dialog";
 import {
   LinkGameAccount,
@@ -17,7 +13,13 @@ import { GameAccount } from "@/shared/lib/types/game-account";
 import { useEffect } from "react";
 import { gameAccountRefreshAll } from "@/services/game-account/data.client";
 import { useMutation } from "@tanstack/react-query";
-import { showToast } from "@/lib/toast";
+import { showToast } from "@/shared/lib/toast";
+import {
+  BoxButton,
+  Dropdown,
+  FormModalContainer,
+  TextInput,
+} from "@/shared/ui";
 
 const items = [{ value: "LEAGUE_OF_LEGENDS", label: "리그 오브 레전드" }];
 

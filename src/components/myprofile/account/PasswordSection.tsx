@@ -1,10 +1,9 @@
-import { BoxButton } from "@/components/common/button/BoxButton";
-import TextInput from "@/components/common/TextInput";
-import ClientApi from "@/lib/clientApi";
-import { passwordSchema } from "@/lib/validation/passwordSchema";
+import ClientApi from "@/shared/api/clientApi";
 import { useState } from "react";
 import { Eye, EyeOff } from "lucide-react";
-import { showToast } from "@/lib/toast";
+import { showToast } from "@/shared/lib/toast";
+import { passwordSchema } from "@/features/auth/model/schema";
+import { BoxButton, TextInput } from "@/shared/ui";
 
 export default function PasswordSection() {
   const [password, setPassword] = useState<string>("");
@@ -102,7 +101,9 @@ export default function PasswordSection() {
             </button>
           }
         />
-        {passwordError && <span className="ml-2 text-sm text-negative">{passwordError}</span>}
+        {passwordError && (
+          <span className="text-negative ml-2 text-sm">{passwordError}</span>
+        )}
         <BoxButton
           text="수정"
           tone="color"

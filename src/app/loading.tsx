@@ -1,4 +1,4 @@
-import LoadingBouncy from "@/components/common/loading/LoadingBouncy";
+import { LoadingBouncy } from "@/shared/ui";
 
 export default function loading() {
   return (

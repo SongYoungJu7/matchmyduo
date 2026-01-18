@@ -1,10 +1,10 @@
-import { EMOJI_SRC_MAP } from "@/shared/lib/types/emoji";
-import { Review } from "@/shared/lib/types/review";
+import { Review } from "@/features/review/model/review";
+import { EMOJI_SRC_MAP } from "@/shared/lib/constants/emoji";
+import formatRelativeTime from "@/shared/lib/utils/format/formatRelativeTime";
+import { Avatar } from "@/shared/ui";
 import Image from "next/image";
-import IntroduceBubble from "../profile/IntroduceBubble";
-import formatRelativeTime from "@/shared/lib/utils/formatRelativeTime";
-import Avatar from "../common/Avatar";
 import { useRouter } from "next/navigation";
+import IntroduceBubble from "../profile/IntroduceBubble";
 
 export default function ReviewRow({ review }: { review: Review }) {
   const router = useRouter();

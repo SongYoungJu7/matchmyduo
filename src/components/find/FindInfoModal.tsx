@@ -1,22 +1,24 @@
 "use client";
 
-import { PostStatus } from "@/shared/lib/types/post";
-import FindCardContainer from "../common/container/FindCardContainer";
-import StateBadge from "../common/StateBadge";
-import { BoxButton } from "../common/button/BoxButton";
-import FindLinkButton from "./FindLinkButton";
 import {
   closeParty,
   getPartyMembers,
   leaveParty,
 } from "@/services/party.client";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
-import LoadingBouncy from "../common/loading/LoadingBouncy";
-import FindMemberCard from "./main-card/FindMemberCard";
 import { useMyParties } from "@/hooks/useMyParties";
 import { Unlink } from "lucide-react";
-import { QUEUE_TYPES_LABEL } from "@/shared/lib/types/party";
+import { QUEUE_TYPES_LABEL } from "@/features/find/model/party";
 import { MyProfile } from "@/shared/lib/types/profile";
+import {
+  BoxButton,
+  FindCardContainer,
+  LoadingBouncy,
+  StateBadge,
+} from "@/shared/ui";
+import { PostStatus } from "@/shared/lib/types/post";
+import FindLinkButton from "./FindLinkButton";
+import FindMemberCard from "./main-card/FindMemberCard";
 
 export default function FindInfoModal({
   currentUserData,

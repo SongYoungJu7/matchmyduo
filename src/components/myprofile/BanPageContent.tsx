@@ -1,18 +1,16 @@
 "use client";
 
-import Avatar from "@/components/common/Avatar";
-import { BoxButton } from "@/components/common/button/BoxButton";
-import ClientApi from "@/lib/clientApi";
+import ClientApi from "@/shared/api/clientApi";
 import {
   useMenuStore,
   useMyProfileMenuStore,
 } from "@/shared/lib/stores/menuStore";
-import { formatDateToDash } from "@/shared/lib/utils/formatDateToDot";
+import { formatDateToDash } from "@/shared/lib/utils/format/formatDateToDot";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { startTransition, useEffect, useOptimistic } from "react";
-import LoadingBouncy from "../common/loading/LoadingBouncy";
 import { getBanUsersList } from "@/services/ban.client";
-import { showToast } from "@/lib/toast";
+import { showToast } from "@/shared/lib/toast";
+import { Avatar, BoxButton, LoadingBouncy } from "@/shared/ui";
 
 export default function BanPageContent() {
   const { setMenu } = useMenuStore();

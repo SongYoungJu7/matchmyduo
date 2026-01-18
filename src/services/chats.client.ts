@@ -1,10 +1,10 @@
-import ClientApi from "@/lib/clientApi";
+import ClientApi from "@/shared/api/clientApi";
 import type {
   ChatRoomsResponseDto,
   ChatRoomDetailDto,
   ChatMessagesResponseDto,
   createChatRoomResponse,
-} from "@/shared/lib/types/chat";
+} from "@/features/chat/model/types";
 
 // 내가 속한 채팅방 목록 조회 (cursor/size는 추후 확장 대비)
 export async function getChatRooms(params?: {

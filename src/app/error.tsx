@@ -3,7 +3,7 @@
 import Image from "next/image";
 import logo from "@/assets/images/logo.svg";
 import { useRouter } from "next/navigation";
-import { BoxButton } from "@/components/common/button/BoxButton";
+import { BoxButton } from "@/shared/ui";
 
 export default function NotFound({
   error,

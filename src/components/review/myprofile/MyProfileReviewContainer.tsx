@@ -9,10 +9,10 @@ import {
   useMyProfileMenuStore,
 } from "@/shared/lib/stores/menuStore";
 import { useGetUserReviewList } from "@/hooks/reviews/useGetUserReviewList";
-import LoadingBouncy from "@/components/common/loading/LoadingBouncy";
 import useGetReviewDistribution from "@/hooks/reviews/useGetReviewDistribution";
 import ReviewList from "@/components/review/myprofile/ReviewList";
 import useGetMyWrittenReviews from "@/hooks/reviews/useGetMyWrittenReviews";
+import { LoadingBouncy } from "@/shared/ui";
 
 export default function MyProfileReviewContainer({
   userId,

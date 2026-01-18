@@ -1,6 +1,5 @@
-import { Fab } from "@/components/common/Fab";
-import Header from "@/components/common/Nav/Header";
 import { getMyProfile } from "@/services/users";
+import { Fab, Header } from "@/shared/ui";
 
 export default async function Layout({
   children,

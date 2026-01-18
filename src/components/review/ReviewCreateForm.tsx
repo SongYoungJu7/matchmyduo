@@ -1,17 +1,19 @@
 "use client";
 
 import { useParams, useRouter, useSearchParams } from "next/navigation";
-import Avatar from "../common/Avatar";
-import { BoxButton } from "../common/button/BoxButton";
-import { EmojiRadioGroup } from "../common/button/EmojiButton";
-import { FormLabelAndContent } from "../common/FormLabelAndContent";
 import { Controller, useForm } from "react-hook-form";
 import { EmojiType } from "@/shared/lib/types/emoji";
-import { PostPartyDetail } from "@/shared/lib/types/party";
-import ClientApi from "@/lib/clientApi";
+import { PostPartyDetail } from "@/features/find/model/party";
+import ClientApi from "@/shared/api/clientApi";
 import { useReviewStore } from "@/shared/lib/stores/reviewStore";
 import { useQueryClient } from "@tanstack/react-query";
-import { showToast } from "@/lib/toast";
+import { showToast } from "@/shared/lib/toast";
+import {
+  Avatar,
+  BoxButton,
+  EmojiRadioGroup,
+  FormLabelAndContent,
+} from "@/shared/ui";
 
 type FormValues = {
   emoji: EmojiType;

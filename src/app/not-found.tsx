@@ -3,7 +3,7 @@
 import Image from "next/image";
 import logo from "@/assets/images/logo.svg";
 import { useRouter } from "next/navigation";
-import { BoxButton } from "@/components/common/button/BoxButton";
+import { BoxButton } from "@/shared/ui";
 
 export default function NotFound() {
   const router = useRouter();
@@ -28,7 +28,7 @@ export default function NotFound() {
             text="홈으로 돌아가기"
             onClick={() => router.push("/")}
             className="py-5 text-xl"
-          ></BoxButton>
+          />
 
           <BoxButton
             size="lg"
@@ -36,7 +36,7 @@ export default function NotFound() {
             text="이전 페이지"
             onClick={() => router.back()}
             className="py-5 text-xl"
-          ></BoxButton>
+          />
         </div>
       </section>
     </main>

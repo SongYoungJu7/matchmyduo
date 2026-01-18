@@ -5,25 +5,27 @@ import overwatchLogo from "@/assets/images/games/overwatch/overwatch-logo.png";
 import valorantLogo from "@/assets/images/games/valorant/valorant-logo.png";
 import Image, { StaticImageData } from "next/image";
 import { useState } from "react";
-import formatRelativeTime from "@/shared/lib/utils/formatRelativeTime";
+import formatRelativeTime from "@/shared/lib/utils/format/formatRelativeTime";
 import { ChevronDown, ChevronUp, Crown } from "lucide-react";
-import IntroduceBubble from "../profile/IntroduceBubble";
-import HorizontalCardContainer from "../common/container/HorizontalCardContainer";
-import StateBadge from "../common/StateBadge";
-import Avatar from "../common/Avatar";
-import { BoxButton } from "../common/button/BoxButton";
 import { twMerge } from "tailwind-merge";
-import { MyPartySummary, QUEUE_TYPES_LABEL } from "@/shared/lib/types/party";
-import { PostStatus } from "@/shared/lib/types/post";
+import { MyPartySummary, QUEUE_TYPES_LABEL } from "@/features/find/model/party";
 import { useGetPartyDetail } from "@/hooks/useGetPartyDetail";
 import { useRouter } from "next/navigation";
 import { useMenuStore } from "@/shared/lib/stores/menuStore";
 import { deletePost } from "@/services/posts.client";
 import { useGetRequestReviews } from "@/hooks/reviews/useGetRequestReviews";
-import { showToast } from "@/lib/toast";
-import { ConfirmModal } from "../common/ConfirmModal";
+import { showToast } from "@/shared/lib/toast";
 import { useQueryClient } from "@tanstack/react-query";
 import { useReviewStore } from "@/shared/lib/stores/reviewStore";
+import {
+  Avatar,
+  BoxButton,
+  ConfirmModal,
+  HorizontalCardContainer,
+  StateBadge,
+} from "@/shared/ui";
+import IntroduceBubble from "../profile/IntroduceBubble";
+import { PostStatus } from "@/shared/lib/types/post";
 
 type GameName = "lol" | "overwatch" | "valorant";
 

@@ -1,15 +1,14 @@
-import Avatar from "@/components/common/Avatar";
-import CircleBtn from "@/components/common/button/CircleBtn";
-import { API_BASE } from "@/lib/clientApi";
-import { showToast } from "@/lib/toast";
+import { API_BASE } from "@/shared/api/clientApi";
+import { showToast } from "@/shared/lib/toast";
 import { MyProfile } from "@/shared/lib/types/profile";
+import { Avatar, CircleBtn } from "@/shared/ui";
 import {
   QueryObserverResult,
   RefetchOptions,
   useMutation,
 } from "@tanstack/react-query";
 import { Pencil } from "lucide-react";
-import { ChangeEvent, useEffect, useRef, useState } from "react";
+import { ChangeEvent, useRef } from "react";
 
 interface ProfileImageProps {
   profileImage: string | undefined;

@@ -1,6 +1,5 @@
-import Header from "@/components/common/Nav/Header";
-import { ServerApi } from "@/lib/serverApi";
 import { getMyProfile } from "@/services/users";
+import { Header } from "@/shared/ui";
 
 export default async function Layout({
   children,

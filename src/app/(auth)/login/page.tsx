@@ -1,8 +1,8 @@
 import logo from "@/assets/images/logo.svg";
-import { BoxButton } from "@/components/common/button/BoxButton";
 import Image from "next/image";
 import Link from "next/link";
 import LoginForm from "@/components/auth/login/LoginForm";
+import { BoxButton } from "@/shared/ui";
 
 export default function page() {
   return (

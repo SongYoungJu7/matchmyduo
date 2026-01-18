@@ -1,14 +1,13 @@
 "use client";
 
-import SearchInput from "@/components/common/SearchInput";
 import { Link, UserRoundSearch } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
 import SearchUserList from "@/components/search/SearchUserList";
 import { useQuery } from "@tanstack/react-query";
 import { UserList } from "@/shared/lib/types/userList";
 import { useRouter, useSearchParams } from "next/navigation";
-import LoadingBouncy from "@/components/common/loading/LoadingBouncy";
 import { useMenuStore } from "@/shared/lib/stores/menuStore";
+import { LoadingBouncy, SearchInput } from "@/shared/ui";
 
 export default function SearchPage() {
   const { setMenu } = useMenuStore();

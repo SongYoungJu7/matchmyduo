@@ -1,11 +1,10 @@
 "use client";
 
 import { SearchUser } from "@/shared/lib/types/userList";
+import { Avatar, HorizontalCardContainer } from "@/shared/ui";
 import { ChevronRight, LinkIcon } from "lucide-react";
 import Link from "next/link";
 import IntroduceBubble from "../profile/IntroduceBubble";
-import Avatar from "../common/Avatar";
-import HorizontalCardContainer from "../common/container/HorizontalCardContainer";
 
 export default function SearchUserCard({ userData }: { userData: SearchUser }) {
   return (

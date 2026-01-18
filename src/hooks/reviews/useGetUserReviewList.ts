@@ -1,5 +1,5 @@
 import { useQuery } from "@tanstack/react-query";
-import { Review } from "@/shared/lib/types/review";
+import { Review } from "@/features/review/model/review";
 import { getUserReviewList } from "@/services/review.client";
 
 export function useGetUserReviewList(userId: number) {

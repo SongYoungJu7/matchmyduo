@@ -1,10 +1,10 @@
-import ClientApi from "@/lib/clientApi";
-import { showToast } from "@/lib/toast";
+import ClientApi from "@/shared/api/clientApi";
+import { showToast } from "@/shared/lib/toast";
 import {
   RequestReviewsResponse,
   Review,
   ReviewDistribution,
-} from "@/shared/lib/types/review";
+} from "@/features/review/model/review";
 
 export async function getUserReviewList(userId: number) {
   const res = await ClientApi(`/api/v1/reviews/users/${userId}`, {

@@ -1,5 +1,5 @@
-import ClientApi from "@/lib/clientApi";
-import { showToast } from "@/lib/toast";
+import ClientApi from "@/shared/api/clientApi";
+import { showToast } from "@/shared/lib/toast";
 import {
   Champion,
   Match,
